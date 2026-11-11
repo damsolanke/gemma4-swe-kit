@@ -9,7 +9,7 @@ LoRA fine-tuning of Gemma 4 31B on a free Kaggle TPU v5e-8 with Tunix (model) an
 | `launcher_template.py` | Kernel entry point: checks for 8 TPU chips, builds a Python 3.12 venv from the lock, runs `train.py` under an 8.5-hour wall-clock guard |
 | `build_kernel.py` | Writes `kernel.py` (the launcher with both trainer files and the lock embedded) and `kernel-metadata.json` |
 | `prep_data.py` | Builds the dataset folder: the renders, `manifest.json` with validation rows and token hashes, `dataset-metadata.json` |
-| `requirements.in`, `requirements.lock.txt` | Pinned stack: jax[tpu] 0.11.0 with libtpu 0.0.44.1, flax 0.12.8, qwix 0.1.8, Tunix at commit e80311f, optax 0.2.8 |
+| `requirements.in`, `requirements.lock.txt` | Pinned stack: jax[tpu] 0.11.0 with libtpu 0.0.44.1, flax 0.12.8, qwix 0.1.8, Tunix at commit e80311f, optax 0.2.8. The lock was re-resolved on 2026-11-11 for security updates (Pillow 13.0.0, filelock, certifi, datasets 5.2.0, huggingface-hub 1.33.0, transformers 5.12.1); the core stack above is unchanged, and the TPU run was last made with the previous lock (commit a9270ed) |
 
 ## Inputs
 
