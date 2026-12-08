@@ -61,7 +61,7 @@ etils==1.14.0
     #   grain
     #   orbax-checkpoint
     #   tensorflow-datasets
-filelock==4.2.10
+filelock==4.3.3
     # via
     #   huggingface-hub
     #   transformers
